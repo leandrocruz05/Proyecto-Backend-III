@@ -1,0 +1,23 @@
+
+> plantilladocumentacion@1.0.0 test
+> mocha "tests/**/*.test.js" --timeout 5000
+
+
+
+  Functional tests - adoption.router.js
+    GET /api/adoptions
+      Ô£ö debe devolver 200 y el listado completo de adopciones
+    GET /api/adoptions/:aid
+      Ô£ö debe devolver 200 cuando la adopcion existe
+      Ô£ö debe devolver 404 cuando la adopcion no existe
+      Ô£ö debe devolver 400 cuando aid no cumple formato ObjectId
+    POST /api/adoptions/:uid/:pid
+      Ô£ö debe devolver 200 y crear la adopcion cuando usuario y mascota son validos
+      Ô£ö debe devolver 404 cuando el usuario no existe
+      Ô£ö debe devolver 404 cuando la mascota no existe
+      Ô£ö debe devolver 400 cuando la mascota ya esta adoptada
+      Ô£ö debe devolver 400 cuando uid o pid tienen formato invalido
+
+
+  9 passing (124ms)
+

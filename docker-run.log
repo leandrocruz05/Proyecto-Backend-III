@@ -1,0 +1,3 @@
+Ôùç injected env (0) from .env // tip: Ôùê secrets for agents [www.dotenvx.com]
+MongoDB connection skipped (SKIP_DB=true)
+Listening on 8080

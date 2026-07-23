@@ -1,0 +1,52 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 377B 0.0s done
+#1 DONE 0.0s
+
+#2 [auth] library/node:pull token for registry-1.docker.io
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/node:22.18.0-alpine
+#3 DONE 1.1s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 97B done
+#4 DONE 0.0s
+
+#5 [1/7] FROM docker.io/library/node:22.18.0-alpine@sha256:1b2479dd35a99687d6638f5976fd235e26c5b37e8122f786fcd5fe231d63de5b
+#5 resolve docker.io/library/node:22.18.0-alpine@sha256:1b2479dd35a99687d6638f5976fd235e26c5b37e8122f786fcd5fe231d63de5b 0.0s done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 1.57kB 0.0s done
+#6 DONE 0.0s
+
+#7 [2/7] WORKDIR /app
+#7 CACHED
+
+#8 [3/7] COPY package.json ./
+#8 CACHED
+
+#9 [4/7] COPY package-lock.json ./
+#9 CACHED
+
+#10 [5/7] RUN npm ci --omit=dev && npm cache clean --force
+#10 CACHED
+
+#11 [6/7] COPY src ./src
+#11 CACHED
+
+#12 [7/7] RUN addgroup -S nodeapp && adduser -S nodeapp -G nodeapp && chown -R nodeapp:nodeapp /app
+#12 CACHED
+
+#13 exporting to image
+#13 exporting layers 0.0s done
+#13 exporting manifest sha256:910d0297014f2742eca940bf842bf9823594d25d1804ed032ad0f2962dcd59b1 done
+#13 exporting config sha256:e336792ddc988cd09bc9442abdc253ab723df92fa7c912e7a87f3c008d0f24f5 done
+#13 exporting attestation manifest sha256:f7baf584f0a85071deca659600043487c772b4b1873da6519dbd850ae16f0a80 0.0s done
+#13 exporting manifest list sha256:c2d9de98ee8d44c21c9b6a46734313c356fd967a93a9b40ef0ba39db3c1692bd
+#13 exporting manifest list sha256:c2d9de98ee8d44c21c9b6a46734313c356fd967a93a9b40ef0ba39db3c1692bd 0.0s done
+#13 naming to docker.io/library/proyectofinal-backend3:1.0.0 done
+#13 unpacking to docker.io/library/proyectofinal-backend3:1.0.0 0.0s done
+#13 DONE 0.3s
